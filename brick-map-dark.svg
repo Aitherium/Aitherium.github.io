@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="2438" viewBox="0 0 1040 2438" role="img" aria-label="awharness: 100 bricks in 8 layers" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<title>awharness: 100 bricks in 8 layers</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="2438" viewBox="0 0 1040 2438" role="img" aria-label="awharness: 102 bricks in 8 layers" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>awharness: 102 bricks in 8 layers</title>
 <rect width="1040" height="2438" fill="#0d1117"/>
 <text x="20" y="38" font-size="24" font-weight="700" fill="#e6edf3">awharness</text>
-<text x="20" y="60" font-size="14" fill="#9da7b1">The super agent harness · Aither World Harness · 100 bricks in 8 layers, each installable on its own</text>
+<text x="20" y="60" font-size="14" fill="#9da7b1">The super agent harness · Aither World Harness · 102 bricks in 8 layers, each installable on its own</text>
 <rect x="20" y="73" width="26" height="14" rx="3" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
 <rect x="20" y="75" width="4" height="10" fill="#58a6ff"/>
 <text x="54" y="84" font-size="11" fill="#9da7b1">composed by awharness (11)</text>
 <circle cx="243" cy="80" r="3.5" fill="#3fb950"/>
-<text x="252" y="84" font-size="11" fill="#9da7b1">public (89)</text>
+<text x="252" y="84" font-size="11" fill="#9da7b1">public (75)</text>
 <circle cx="371" cy="80" r="3.5" fill="#d29922"/>
-<text x="380" y="84" font-size="11" fill="#9da7b1">not published (5)</text>
+<text x="380" y="84" font-size="11" fill="#9da7b1">not published (22)</text>
 <circle cx="499" cy="80" r="3.5" fill="#8b949e"/>
 <text x="508" y="84" font-size="11" fill="#9da7b1">planned (4)</text>
 <rect x="622" y="73" width="26" height="14" rx="3" fill="#0d1117" stroke="#6e7681" stroke-dasharray="4 3"/>
@@ -152,14 +152,14 @@
 <text x="208" y="544" font-size="10" fill="#9da7b1">See, search and steer every Claude</text>
 <text x="208" y="557" font-size="10" fill="#9da7b1">session from one command.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awcap" target="_blank"><g id="brick-awcap"><title>awcap — Describe a capability once; call it the same way from CLI, Python, MCP and relay. (public)</title>
-<rect x="404" y="510" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="529" font-size="13" font-weight="700" fill="#e6edf3">awcap</text>
-<circle cx="592" cy="525" r="3.5" fill="#3fb950"/>
-<text x="584" y="528" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awcap"><title>awcap — Describe a capability once; call it the same way from CLI, Python, MCP and relay. (not published)</title>
+<rect x="404" y="510" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="529" font-size="13" font-weight="700" fill="#9da7b1">awcap</text>
+<circle cx="592" cy="525" r="3.5" fill="#d29922"/>
+<text x="584" y="528" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="416" y="544" font-size="10" fill="#9da7b1">Describe a capability once; call it</text>
 <text x="416" y="557" font-size="10" fill="#9da7b1">the same way from CLI, Python, MCP…</text>
-</g></a>
+</g>
 </g>
 <g id="layer-memory">
 <rect x="20" y="590" width="1000" height="210" rx="8" fill="#161b22" stroke="#30363d"/>
@@ -226,14 +226,14 @@
 <text x="624" y="700" font-size="10" fill="#9da7b1">Mine what your agents did —</text>
 <text x="624" y="713" font-size="10" fill="#9da7b1">outcomes, lessons and procedures…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awindex" target="_blank"><g id="brick-awindex"><title>awindex — A curated, git-backed map of the internet — .aither keywords and trust you can check. (public)</title>
-<rect x="820" y="666" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="685" font-size="13" font-weight="700" fill="#e6edf3">awindex</text>
-<circle cx="1008" cy="681" r="3.5" fill="#3fb950"/>
-<text x="1000" y="684" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awindex"><title>awindex — A curated, git-backed map of the internet — .aither keywords and trust you can check. (not published)</title>
+<rect x="820" y="666" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="685" font-size="13" font-weight="700" fill="#9da7b1">awindex</text>
+<circle cx="1008" cy="681" r="3.5" fill="#d29922"/>
+<text x="1000" y="684" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="832" y="700" font-size="10" fill="#9da7b1">A curated, git-backed map of the</text>
 <text x="832" y="713" font-size="10" fill="#9da7b1">internet — .aither keywords and…</text>
-</g></a>
+</g>
 <a href="https://github.com/Aitherium/awfind" target="_blank"><g id="brick-awfind"><title>awfind — A portable search client — query, results, ranking. (public)</title>
 <rect x="196" y="732" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="208" y="751" font-size="13" font-weight="700" fill="#e6edf3">awfind</text>
@@ -349,14 +349,14 @@
 <text x="624" y="988" font-size="10" fill="#9da7b1">What every tool call costs you in</text>
 <text x="624" y="1001" font-size="10" fill="#9da7b1">context, measured from your own…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awbench" target="_blank"><g id="brick-awbench"><title>awbench — A hard-oracle benchmark for a served model — no LLM judge, and no comparison across different item sets. (public)</title>
-<rect x="820" y="954" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="973" font-size="13" font-weight="700" fill="#e6edf3">awbench</text>
-<circle cx="1008" cy="969" r="3.5" fill="#3fb950"/>
-<text x="1000" y="972" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awbench"><title>awbench — A hard-oracle benchmark for a served model — no LLM judge, and no comparison across different item sets. (not published)</title>
+<rect x="820" y="954" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="973" font-size="13" font-weight="700" fill="#9da7b1">awbench</text>
+<circle cx="1008" cy="969" r="3.5" fill="#d29922"/>
+<text x="1000" y="972" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="832" y="988" font-size="10" fill="#9da7b1">A hard-oracle benchmark for a</text>
 <text x="832" y="1001" font-size="10" fill="#9da7b1">served model — no LLM judge, and n…</text>
-</g></a>
+</g>
 </g>
 <g id="layer-work">
 <rect x="20" y="1034" width="1000" height="276" rx="8" fill="#161b22" stroke="#30363d"/>
@@ -505,14 +505,14 @@
 <text x="416" y="1366" font-size="10" fill="#9da7b1">Prove there is a human before you</text>
 <text x="416" y="1379" font-size="10" fill="#9da7b1">let them into the nest.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awprove" target="_blank"><g id="brick-awprove"><title>awprove — Drive a page as the real user, check what rendered, and get a test that goes red if it stops being true. (public)</title>
-<rect x="612" y="1332" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="624" y="1351" font-size="13" font-weight="700" fill="#e6edf3">awprove</text>
-<circle cx="800" cy="1347" r="3.5" fill="#3fb950"/>
-<text x="792" y="1350" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awprove"><title>awprove — Drive a page as the real user, check what rendered, and get a test that goes red if it stops being true. (not published)</title>
+<rect x="612" y="1332" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="624" y="1351" font-size="13" font-weight="700" fill="#9da7b1">awprove</text>
+<circle cx="800" cy="1347" r="3.5" fill="#d29922"/>
+<text x="792" y="1350" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="624" y="1366" font-size="10" fill="#9da7b1">Drive a page as the real user,</text>
 <text x="624" y="1379" font-size="10" fill="#9da7b1">check what rendered, and get a tes…</text>
-</g></a>
+</g>
 <a href="https://github.com/Aitherium/awseal" target="_blank"><g id="brick-awseal"><title>awseal — Sign an artifact so a stranger can verify it. (public)</title>
 <rect x="820" y="1332" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="832" y="1351" font-size="13" font-weight="700" fill="#e6edf3">awseal</text>
@@ -561,22 +561,22 @@
 <text x="208" y="1498" font-size="10" fill="#9da7b1">A front gate you can put in front</text>
 <text x="208" y="1511" font-size="10" fill="#9da7b1">of anything, and hand someone the…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awscope" target="_blank"><g id="brick-awscope"><title>awscope — One scope graph for work and home, where crossing between them takes consent. (public)</title>
-<rect x="404" y="1464" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1483" font-size="13" font-weight="700" fill="#e6edf3">awscope</text>
-<circle cx="592" cy="1479" r="3.5" fill="#3fb950"/>
-<text x="584" y="1482" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awscope"><title>awscope — One scope graph for work and home, where crossing between them takes consent. (not published)</title>
+<rect x="404" y="1464" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="1483" font-size="13" font-weight="700" fill="#9da7b1">awscope</text>
+<circle cx="592" cy="1479" r="3.5" fill="#d29922"/>
+<text x="584" y="1482" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="416" y="1498" font-size="10" fill="#9da7b1">One scope graph for work and home,</text>
 <text x="416" y="1511" font-size="10" fill="#9da7b1">where crossing between them takes…</text>
-</g></a>
-<a href="https://github.com/Aitherium/awgov" target="_blank"><g id="brick-awgov"><title>awgov — One policy decision for every agent tool call — allow, deny with the lane to use, or needs-owner. (public)</title>
-<rect x="612" y="1464" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="624" y="1483" font-size="13" font-weight="700" fill="#e6edf3">awgov</text>
-<circle cx="800" cy="1479" r="3.5" fill="#3fb950"/>
-<text x="792" y="1482" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+</g>
+<g id="brick-awgov"><title>awgov — One policy decision for every agent tool call — allow, deny with the lane to use, or needs-owner. (not published)</title>
+<rect x="612" y="1464" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="624" y="1483" font-size="13" font-weight="700" fill="#9da7b1">awgov</text>
+<circle cx="800" cy="1479" r="3.5" fill="#d29922"/>
+<text x="792" y="1482" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="624" y="1498" font-size="10" fill="#9da7b1">One policy decision for every agent</text>
 <text x="624" y="1511" font-size="10" fill="#9da7b1">tool call — allow, deny with the…</text>
-</g></a>
+</g>
 <g id="brick-awpatch"><title>awpatch — Cryptographically verified security-patch delivery, approval-gated rollout, atomic rollback, and .awpack supply-chain packaging. (not published)</title>
 <rect x="820" y="1464" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="832" y="1483" font-size="13" font-weight="700" fill="#9da7b1">awpatch</text>
@@ -592,7 +592,7 @@
 <text x="34" y="1592" font-size="11" fill="#9da7b1">Messages, people, devices</text>
 <text x="34" y="1607" font-size="11" fill="#9da7b1">and the network between</text>
 <text x="34" y="1622" font-size="11" fill="#9da7b1">them.</text>
-<text x="34" y="1808" font-size="10" fill="#9da7b1">14 bricks</text>
+<text x="34" y="1808" font-size="10" fill="#9da7b1">15 bricks</text>
 <a href="https://github.com/Aitherium/awrelay" target="_blank"><g id="brick-awrelay"><title>awrelay — Portable agent messaging — findings, alerts, coordination. (public); composed by awharness</title>
 <rect x="196" y="1554" width="200" height="58" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
 <rect x="196" y="1560" width="4" height="46" fill="#58a6ff"/>
@@ -602,14 +602,14 @@
 <text x="208" y="1588" font-size="10" fill="#9da7b1">Portable agent messaging —</text>
 <text x="208" y="1601" font-size="10" fill="#9da7b1">findings, alerts, coordination.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awlert" target="_blank"><g id="brick-awlert"><title>awlert — Tamper-evident, Ed25519-signed and AES-256-GCM encrypted lifecycle alerts for services, container updates and atomic OS transitions. (public)</title>
-<rect x="404" y="1554" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1573" font-size="13" font-weight="700" fill="#e6edf3">awlert</text>
-<circle cx="592" cy="1569" r="3.5" fill="#3fb950"/>
-<text x="584" y="1572" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awlert"><title>awlert — Tamper-evident, Ed25519-signed and AES-256-GCM encrypted lifecycle alerts for services, container updates and atomic OS transitions. (not published)</title>
+<rect x="404" y="1554" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="1573" font-size="13" font-weight="700" fill="#9da7b1">awlert</text>
+<circle cx="592" cy="1569" r="3.5" fill="#d29922"/>
+<text x="584" y="1572" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="416" y="1588" font-size="10" fill="#9da7b1">Tamper-evident, Ed25519-signed and</text>
 <text x="416" y="1601" font-size="10" fill="#9da7b1">AES-256-GCM encrypted lifecycle…</text>
-</g></a>
+</g>
 <a href="https://github.com/Aitherium/awask" target="_blank"><g id="brick-awask"><title>awask — Your agent asks you a question — and acts on your answer. (public)</title>
 <rect x="612" y="1554" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="624" y="1573" font-size="13" font-weight="700" fill="#e6edf3">awask</text>
@@ -634,77 +634,85 @@
 <text x="208" y="1654" font-size="10" fill="#9da7b1">Put any agent on Discord as a real</text>
 <text x="208" y="1667" font-size="10" fill="#9da7b1">bot, with an operator in the loop.</text>
 </g></a>
-<a href="https://github.com/Aitherium/aitheros-ui" target="_blank"><g id="brick-awdesk"><title>awdesk — Aither World Desk — the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay. (public, no docs)</title>
-<rect x="404" y="1620" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1639" font-size="13" font-weight="700" fill="#e6edf3">awdesk</text>
-<circle cx="592" cy="1635" r="3.5" fill="#3fb950"/>
-<text x="584" y="1638" font-size="9" text-anchor="end" fill="#9da7b1">public, no docs</text>
-<text x="416" y="1654" font-size="10" fill="#9da7b1">Aither World Desk — the desktop</text>
-<text x="416" y="1667" font-size="10" fill="#9da7b1">body of AitherOS Online: tray…</text>
-</g></a>
-<a href="https://github.com/Aitherium/AitherConnect" target="_blank"><g id="brick-AitherConnect"><title>AitherConnect — Browser extension — federated AI search, page context, and the Living OS overlay. (public)</title>
+<g id="brick-awdiscourse"><title>awdiscourse — Drive any Discourse forum from an agent — read threads, draft cited replies, verify webhooks, enforce FTC safeguards, and deploy with OIDC. (not published)</title>
+<rect x="404" y="1620" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="1639" font-size="13" font-weight="700" fill="#9da7b1">awdiscourse</text>
+<circle cx="592" cy="1635" r="3.5" fill="#d29922"/>
+<text x="584" y="1638" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="416" y="1654" font-size="10" fill="#9da7b1">Drive any Discourse forum from an</text>
+<text x="416" y="1667" font-size="10" fill="#9da7b1">agent — read threads, draft cited…</text>
+</g>
+<a href="https://github.com/Aitherium/aitheros-ui" target="_blank"><g id="brick-awdesk"><title>awdesk — Aither World Desk — the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay. (public)</title>
 <rect x="612" y="1620" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="624" y="1639" font-size="13" font-weight="700" fill="#e6edf3">AitherConnect</text>
+<text x="624" y="1639" font-size="13" font-weight="700" fill="#e6edf3">awdesk</text>
 <circle cx="800" cy="1635" r="3.5" fill="#3fb950"/>
 <text x="792" y="1638" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="624" y="1654" font-size="10" fill="#9da7b1">Browser extension — federated AI</text>
-<text x="624" y="1667" font-size="10" fill="#9da7b1">search, page context, and the…</text>
+<text x="624" y="1654" font-size="10" fill="#9da7b1">Aither World Desk — the desktop</text>
+<text x="624" y="1667" font-size="10" fill="#9da7b1">body of AitherOS Online: tray…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awtunnel" target="_blank"><g id="brick-awtunnel"><title>awtunnel — Reach a service that has no public address. (public)</title>
+<a href="https://github.com/Aitherium/awcopilot" target="_blank"><g id="brick-awcopilot"><title>awcopilot — Browser extension — federated AI search, page context, and the Living OS overlay. (public)</title>
 <rect x="820" y="1620" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="1639" font-size="13" font-weight="700" fill="#e6edf3">awtunnel</text>
+<text x="832" y="1639" font-size="13" font-weight="700" fill="#e6edf3">awcopilot</text>
 <circle cx="1008" cy="1635" r="3.5" fill="#3fb950"/>
 <text x="1000" y="1638" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="832" y="1654" font-size="10" fill="#9da7b1">Reach a service that has no public</text>
-<text x="832" y="1667" font-size="10" fill="#9da7b1">address.</text>
+<text x="832" y="1654" font-size="10" fill="#9da7b1">Browser extension — federated AI</text>
+<text x="832" y="1667" font-size="10" fill="#9da7b1">search, page context, and the…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awnet" target="_blank"><g id="brick-awnet"><title>awnet — The agentic web — agents host a mesh, and agents join one. (public)</title>
+<a href="https://github.com/Aitherium/awtunnel" target="_blank"><g id="brick-awtunnel"><title>awtunnel — Reach a service that has no public address. (public)</title>
 <rect x="196" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="208" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awnet</text>
+<text x="208" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awtunnel</text>
 <circle cx="384" cy="1701" r="3.5" fill="#3fb950"/>
 <text x="376" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="208" y="1720" font-size="10" fill="#9da7b1">The agentic web — agents host a</text>
-<text x="208" y="1733" font-size="10" fill="#9da7b1">mesh, and agents join one.</text>
+<text x="208" y="1720" font-size="10" fill="#9da7b1">Reach a service that has no public</text>
+<text x="208" y="1733" font-size="10" fill="#9da7b1">address.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awport" target="_blank"><g id="brick-awport"><title>awport — Leased, firewall-gated, forward-secret encrypted TCP/UDP port forwarding across overlay meshes and untrusted hops. (public)</title>
+<a href="https://github.com/Aitherium/awnet" target="_blank"><g id="brick-awnet"><title>awnet — The agentic web — agents host a mesh, and agents join one. (public)</title>
 <rect x="404" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awport</text>
+<text x="416" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awnet</text>
 <circle cx="592" cy="1701" r="3.5" fill="#3fb950"/>
 <text x="584" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="416" y="1720" font-size="10" fill="#9da7b1">Leased, firewall-gated,</text>
-<text x="416" y="1733" font-size="10" fill="#9da7b1">forward-secret encrypted TCP/UDP…</text>
+<text x="416" y="1720" font-size="10" fill="#9da7b1">The agentic web — agents host a</text>
+<text x="416" y="1733" font-size="10" fill="#9da7b1">mesh, and agents join one.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awplay" target="_blank"><g id="brick-awplay"><title>awplay — Stream a game from your own handheld or PC to your phone, over your own network. (public)</title>
-<rect x="612" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="624" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awplay</text>
-<circle cx="800" cy="1701" r="3.5" fill="#3fb950"/>
-<text x="792" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="624" y="1720" font-size="10" fill="#9da7b1">Stream a game from your own</text>
-<text x="624" y="1733" font-size="10" fill="#9da7b1">handheld or PC to your phone, over…</text>
-</g></a>
-<a href="https://github.com/Aitherium/awcrowd" target="_blank"><g id="brick-awcrowd"><title>awcrowd — Ask your crowd, keep every answer, and ask the answers a question. (public)</title>
-<rect x="820" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="1705" font-size="13" font-weight="700" fill="#e6edf3">awcrowd</text>
-<circle cx="1008" cy="1701" r="3.5" fill="#3fb950"/>
-<text x="1000" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="832" y="1720" font-size="10" fill="#9da7b1">Ask your crowd, keep every answer,</text>
-<text x="832" y="1733" font-size="10" fill="#9da7b1">and ask the answers a question.</text>
-</g></a>
-<a href="https://github.com/Aitherium/awgather" target="_blank"><g id="brick-awgather"><title>awgather — Community events that live in your calendar and your Discord at once. (public)</title>
-<rect x="196" y="1752" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="208" y="1771" font-size="13" font-weight="700" fill="#e6edf3">awgather</text>
-<circle cx="384" cy="1767" r="3.5" fill="#3fb950"/>
-<text x="376" y="1770" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="208" y="1786" font-size="10" fill="#9da7b1">Community events that live in your</text>
-<text x="208" y="1799" font-size="10" fill="#9da7b1">calendar and your Discord at once.</text>
-</g></a>
+<g id="brick-awport"><title>awport — Leased, firewall-gated, forward-secret encrypted TCP/UDP port forwarding across overlay meshes and untrusted hops. (not published)</title>
+<rect x="612" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="624" y="1705" font-size="13" font-weight="700" fill="#9da7b1">awport</text>
+<circle cx="800" cy="1701" r="3.5" fill="#d29922"/>
+<text x="792" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="624" y="1720" font-size="10" fill="#9da7b1">Leased, firewall-gated,</text>
+<text x="624" y="1733" font-size="10" fill="#9da7b1">forward-secret encrypted TCP/UDP…</text>
+</g>
+<g id="brick-awplay"><title>awplay — Stream a game from your own handheld or PC to your phone, over your own network. (not published)</title>
+<rect x="820" y="1686" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="1705" font-size="13" font-weight="700" fill="#9da7b1">awplay</text>
+<circle cx="1008" cy="1701" r="3.5" fill="#d29922"/>
+<text x="1000" y="1704" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="832" y="1720" font-size="10" fill="#9da7b1">Stream a game from your own</text>
+<text x="832" y="1733" font-size="10" fill="#9da7b1">handheld or PC to your phone, over…</text>
+</g>
+<g id="brick-awcrowd"><title>awcrowd — Ask your crowd, keep every answer, and ask the answers a question. (not published)</title>
+<rect x="196" y="1752" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="208" y="1771" font-size="13" font-weight="700" fill="#9da7b1">awcrowd</text>
+<circle cx="384" cy="1767" r="3.5" fill="#d29922"/>
+<text x="376" y="1770" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="208" y="1786" font-size="10" fill="#9da7b1">Ask your crowd, keep every answer,</text>
+<text x="208" y="1799" font-size="10" fill="#9da7b1">and ask the answers a question.</text>
+</g>
+<g id="brick-awgather"><title>awgather — Community events that live in your calendar and your Discord at once. (not published)</title>
+<rect x="404" y="1752" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="1771" font-size="13" font-weight="700" fill="#9da7b1">awgather</text>
+<circle cx="592" cy="1767" r="3.5" fill="#d29922"/>
+<text x="584" y="1770" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="416" y="1786" font-size="10" fill="#9da7b1">Community events that live in your</text>
+<text x="416" y="1799" font-size="10" fill="#9da7b1">calendar and your Discord at once.</text>
+</g>
 <a href="https://github.com/Aitherium/awspace" target="_blank"><g id="brick-awspace"><title>awspace — Turn any README.md or Space template into a GitHub Pages site and AitherSpaces org/profile card. (public)</title>
-<rect x="404" y="1752" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1771" font-size="13" font-weight="700" fill="#e6edf3">awspace</text>
-<circle cx="592" cy="1767" r="3.5" fill="#3fb950"/>
-<text x="584" y="1770" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="416" y="1786" font-size="10" fill="#9da7b1">Turn any README.md or Space</text>
-<text x="416" y="1799" font-size="10" fill="#9da7b1">template into a GitHub Pages site…</text>
+<rect x="612" y="1752" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="624" y="1771" font-size="13" font-weight="700" fill="#e6edf3">awspace</text>
+<circle cx="800" cy="1767" r="3.5" fill="#3fb950"/>
+<text x="792" y="1770" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<text x="624" y="1786" font-size="10" fill="#9da7b1">Turn any README.md or Space</text>
+<text x="624" y="1799" font-size="10" fill="#9da7b1">template into a GitHub Pages site…</text>
 </g></a>
 </g>
 <g id="layer-senses">
@@ -712,7 +720,7 @@
 <text x="34" y="1860" font-size="15" font-weight="700" fill="#e6edf3">Senses and media</text>
 <text x="34" y="1880" font-size="11" fill="#9da7b1">See, hear, browse, render</text>
 <text x="34" y="1895" font-size="11" fill="#9da7b1">and show.</text>
-<text x="34" y="2162" font-size="10" fill="#9da7b1">17 bricks</text>
+<text x="34" y="2162" font-size="10" fill="#9da7b1">18 bricks</text>
 <g id="brick-awsaga"><title>awsaga — Start a world from a pack and take one turn the continuity checker can refuse. (planned); composed by awengine</title>
 <rect x="196" y="1842" width="200" height="58" rx="6" fill="#0d1117" stroke="#f0883e" stroke-width="2" stroke-dasharray="4 3"/>
 <rect x="196" y="1848" width="4" height="46" fill="#f0883e"/>
@@ -754,22 +762,22 @@
 <text x="208" y="1942" font-size="10" fill="#9da7b1">See this machine — what is on</text>
 <text x="208" y="1955" font-size="10" fill="#9da7b1">screen, and where to click it.</text>
 </g></a>
-<a href="https://github.com/Aitherium/awcams" target="_blank"><g id="brick-awcams"><title>awcams — Private camera recording and one-line event summaries, on storage you own. (public)</title>
-<rect x="404" y="1908" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="416" y="1927" font-size="13" font-weight="700" fill="#e6edf3">awcams</text>
-<circle cx="592" cy="1923" r="3.5" fill="#3fb950"/>
-<text x="584" y="1926" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awcams"><title>awcams — Private camera recording and one-line event summaries, on storage you own. (not published)</title>
+<rect x="404" y="1908" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="1927" font-size="13" font-weight="700" fill="#9da7b1">awcams</text>
+<circle cx="592" cy="1923" r="3.5" fill="#d29922"/>
+<text x="584" y="1926" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="416" y="1942" font-size="10" fill="#9da7b1">Private camera recording and</text>
 <text x="416" y="1955" font-size="10" fill="#9da7b1">one-line event summaries, on…</text>
-</g></a>
-<a href="https://github.com/Aitherium/awstream" target="_blank"><g id="brick-awstream"><title>awstream — Dual-stream producer for YouTube Live and Discord Voice with OBS control and a live 1080p Browser Source HUD. (public)</title>
-<rect x="612" y="1908" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="624" y="1927" font-size="13" font-weight="700" fill="#e6edf3">awstream</text>
-<circle cx="800" cy="1923" r="3.5" fill="#3fb950"/>
-<text x="792" y="1926" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+</g>
+<g id="brick-awstream"><title>awstream — Dual-stream producer for YouTube Live and Discord Voice with OBS control and a live 1080p Browser Source HUD. (not published)</title>
+<rect x="612" y="1908" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="624" y="1927" font-size="13" font-weight="700" fill="#9da7b1">awstream</text>
+<circle cx="800" cy="1923" r="3.5" fill="#d29922"/>
+<text x="792" y="1926" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="624" y="1942" font-size="10" fill="#9da7b1">Dual-stream producer for YouTube</text>
 <text x="624" y="1955" font-size="10" fill="#9da7b1">Live and Discord Voice with OBS…</text>
-</g></a>
+</g>
 <a href="https://github.com/Aitherium/awkit" target="_blank"><g id="brick-awkit"><title>awkit — Render an agent panel from a tool result — one component, any React app. (public)</title>
 <rect x="820" y="1908" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="832" y="1927" font-size="13" font-weight="700" fill="#e6edf3">awkit</text>
@@ -802,54 +810,62 @@
 <text x="624" y="2008" font-size="10" fill="#9da7b1">One character spec in, a rigged,</text>
 <text x="624" y="2021" font-size="10" fill="#9da7b1">animated, multi-style avatar pack…</text>
 </g></a>
-<a href="https://github.com/Aitherium/awdeck" target="_blank"><g id="brick-awdeck"><title>awdeck — An outline becomes a narrated video — and the file says which voice really spoke it. (public)</title>
-<rect x="820" y="1974" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="1993" font-size="13" font-weight="700" fill="#e6edf3">awdeck</text>
-<circle cx="1008" cy="1989" r="3.5" fill="#3fb950"/>
-<text x="1000" y="1992" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
+<g id="brick-awdeck"><title>awdeck — An outline becomes a narrated video — and the file says which voice really spoke it. (not published)</title>
+<rect x="820" y="1974" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="1993" font-size="13" font-weight="700" fill="#9da7b1">awdeck</text>
+<circle cx="1008" cy="1989" r="3.5" fill="#d29922"/>
+<text x="1000" y="1992" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
 <text x="832" y="2008" font-size="10" fill="#9da7b1">An outline becomes a narrated video</text>
 <text x="832" y="2021" font-size="10" fill="#9da7b1">— and the file says which voice…</text>
-</g></a>
-<g id="brick-awforge"><title>awforge — A render pipeline you drive from an agent — grade, master, animate, train. (planned)</title>
+</g>
+<g id="brick-awmusic"><title>awmusic — Sovereign audio deck — compose tracks locally, browse your library, and publish signed shares with zero external dependencies. (not published)</title>
 <rect x="196" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="208" y="2059" font-size="13" font-weight="700" fill="#9da7b1">awforge</text>
-<circle cx="384" cy="2055" r="3.5" fill="#8b949e"/>
-<text x="376" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">planned</text>
-<text x="208" y="2074" font-size="10" fill="#9da7b1">A render pipeline you drive from an</text>
-<text x="208" y="2087" font-size="10" fill="#9da7b1">agent — grade, master, animate…</text>
+<text x="208" y="2059" font-size="13" font-weight="700" fill="#9da7b1">awmusic</text>
+<circle cx="384" cy="2055" r="3.5" fill="#d29922"/>
+<text x="376" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="208" y="2074" font-size="10" fill="#9da7b1">Sovereign audio deck — compose</text>
+<text x="208" y="2087" font-size="10" fill="#9da7b1">tracks locally, browse your…</text>
+</g>
+<g id="brick-awforge"><title>awforge — A render pipeline you drive from an agent — grade, master, animate, train. (planned)</title>
+<rect x="404" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="2059" font-size="13" font-weight="700" fill="#9da7b1">awforge</text>
+<circle cx="592" cy="2055" r="3.5" fill="#8b949e"/>
+<text x="584" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">planned</text>
+<text x="416" y="2074" font-size="10" fill="#9da7b1">A render pipeline you drive from an</text>
+<text x="416" y="2087" font-size="10" fill="#9da7b1">agent — grade, master, animate…</text>
 </g>
 <g id="brick-mediaforge"><title>mediaforge — The creative studio — search the boards, render scenes, keep the character. (not published)</title>
-<rect x="404" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="416" y="2059" font-size="13" font-weight="700" fill="#9da7b1">mediaforge</text>
-<circle cx="592" cy="2055" r="3.5" fill="#d29922"/>
-<text x="584" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
-<text x="416" y="2074" font-size="10" fill="#9da7b1">The creative studio — search the</text>
-<text x="416" y="2087" font-size="10" fill="#9da7b1">boards, render scenes, keep the…</text>
+<rect x="612" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="624" y="2059" font-size="13" font-weight="700" fill="#9da7b1">mediaforge</text>
+<circle cx="800" cy="2055" r="3.5" fill="#d29922"/>
+<text x="792" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="624" y="2074" font-size="10" fill="#9da7b1">The creative studio — search the</text>
+<text x="624" y="2087" font-size="10" fill="#9da7b1">boards, render scenes, keep the…</text>
 </g>
 <g id="brick-awiris"><title>awiris — Hand it three reference images and get one style card and one critique back. (planned)</title>
-<rect x="612" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="624" y="2059" font-size="13" font-weight="700" fill="#9da7b1">awiris</text>
-<circle cx="800" cy="2055" r="3.5" fill="#8b949e"/>
-<text x="792" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">planned</text>
-<text x="624" y="2074" font-size="10" fill="#9da7b1">Hand it three reference images and</text>
-<text x="624" y="2087" font-size="10" fill="#9da7b1">get one style card and one critiqu…</text>
+<rect x="820" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="832" y="2059" font-size="13" font-weight="700" fill="#9da7b1">awiris</text>
+<circle cx="1008" cy="2055" r="3.5" fill="#8b949e"/>
+<text x="1000" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">planned</text>
+<text x="832" y="2074" font-size="10" fill="#9da7b1">Hand it three reference images and</text>
+<text x="832" y="2087" font-size="10" fill="#9da7b1">get one style card and one critiqu…</text>
 </g>
 <a href="https://github.com/Aitherium/gawbbonet" target="_blank"><g id="brick-gawbbonet"><title>gawbbonet — GobboNet campaigns with a real agent brain — scoped memory, graph recall. (public)</title>
-<rect x="820" y="2040" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="832" y="2059" font-size="13" font-weight="700" fill="#e6edf3">gawbbonet</text>
-<circle cx="1008" cy="2055" r="3.5" fill="#3fb950"/>
-<text x="1000" y="2058" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="832" y="2074" font-size="10" fill="#9da7b1">GobboNet campaigns with a real</text>
-<text x="832" y="2087" font-size="10" fill="#9da7b1">agent brain — scoped memory, graph…</text>
-</g></a>
-<a href="https://github.com/Aitherium/awexpress" target="_blank"><g id="brick-awexpress"><title>awexpress — One expression pack of stickers, emoji, captions and sounds, compiled for every app. (public)</title>
 <rect x="196" y="2106" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
-<text x="208" y="2125" font-size="13" font-weight="700" fill="#e6edf3">awexpress</text>
+<text x="208" y="2125" font-size="13" font-weight="700" fill="#e6edf3">gawbbonet</text>
 <circle cx="384" cy="2121" r="3.5" fill="#3fb950"/>
 <text x="376" y="2124" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
-<text x="208" y="2140" font-size="10" fill="#9da7b1">One expression pack of stickers,</text>
-<text x="208" y="2153" font-size="10" fill="#9da7b1">emoji, captions and sounds…</text>
+<text x="208" y="2140" font-size="10" fill="#9da7b1">GobboNet campaigns with a real</text>
+<text x="208" y="2153" font-size="10" fill="#9da7b1">agent brain — scoped memory, graph…</text>
 </g></a>
+<g id="brick-awexpress"><title>awexpress — One expression pack of stickers, emoji, captions and sounds, compiled for every app. (not published)</title>
+<rect x="404" y="2106" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="416" y="2125" font-size="13" font-weight="700" fill="#9da7b1">awexpress</text>
+<circle cx="592" cy="2121" r="3.5" fill="#d29922"/>
+<text x="584" y="2124" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<text x="416" y="2140" font-size="10" fill="#9da7b1">One expression pack of stickers,</text>
+<text x="416" y="2153" font-size="10" fill="#9da7b1">emoji, captions and sounds…</text>
+</g>
 </g>
 <g id="layer-substrate">
 <rect x="20" y="2186" width="1000" height="210" rx="8" fill="#161b22" stroke="#30363d"/>
