@@ -76,6 +76,8 @@
     { id: "awvision", label: "awvision", blurb: "See an image — describe it, ask it a..." },
     { id: "awcams", label: "awcams", blurb: "Private camera recording and one-line event..." },
     { id: "awscreen", label: "awscreen", blurb: "See this machine — what is on screen, and..." },
+    { id: "awxr", label: "awxr", blurb: "Spatial AR glasses computer-use engine —..." },
+    { id: "awblackbox", label: "awblackbox", blurb: "Zero-video perception flight recorder &..." },
     { id: "awkit", label: "awkit", blurb: "Render an agent panel from a tool result —..." },
     { id: "awbeads", label: "awbeads", blurb: "A spatial canvas for a page — arrange things,..." },
     { id: "awsprite", label: "awsprite", blurb: "Hatch a companion that grows only from what..." },
@@ -114,7 +116,10 @@
     { id: "awstream", label: "awstream", blurb: "Dual-stream producer for YouTube Live and..." },
     { id: "awlert", label: "awlert", blurb: "Tamper-evident, Ed25519-signed and..." },
     { id: "awport", label: "awport", blurb: "Leased, firewall-gated, forward-secret..." },
+    { id: "awboot", label: "awboot", blurb: "Verifiable PXE, iPXE, UEFI HTTP Boot, and..." },
+    { id: "awdiscourse", label: "awdiscourse", blurb: "Drive any Discourse forum from an agent —..." },
     { id: "awcode", label: "awcode", blurb: "Native Rust GPUI IDE for AitherOS, awnix &..." },
+    { id: "awmusic", label: "awmusic", blurb: "Sovereign audio deck — compose tracks..." },
     { id: "awact", label: "awact", blurb: "Out-of-band GitHub Actions runner substrate..." }
   ];
 
