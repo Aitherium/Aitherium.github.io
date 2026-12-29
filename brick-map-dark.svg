@@ -7,9 +7,9 @@
 <rect x="20" y="75" width="4" height="10" fill="#58a6ff"/>
 <text x="54" y="84" font-size="11" fill="#9da7b1">composed by awharness (15)</text>
 <circle cx="243" cy="80" r="3.5" fill="#3fb950"/>
-<text x="252" y="84" font-size="11" fill="#9da7b1">public (93)</text>
+<text x="252" y="84" font-size="11" fill="#9da7b1">public (98)</text>
 <circle cx="371" cy="80" r="3.5" fill="#d29922"/>
-<text x="380" y="84" font-size="11" fill="#9da7b1">not published (9)</text>
+<text x="380" y="84" font-size="11" fill="#9da7b1">not published (4)</text>
 <circle cx="499" cy="80" r="3.5" fill="#8b949e"/>
 <text x="508" y="84" font-size="11" fill="#9da7b1">planned (4)</text>
 <rect x="622" y="73" width="26" height="14" rx="3" fill="#0d1117" stroke="#6e7681" stroke-dasharray="4 3"/>
@@ -647,14 +647,14 @@
 <text x="208" y="1733" font-size="10" fill="#9da7b1">Put any agent on Discord as a real</text>
 <text x="208" y="1746" font-size="10" fill="#9da7b1">bot, with an operator in the loop.</text>
 </g></a>
-<g id="brick-awdiscourse"><title>awdiscourse — Drive any Discourse forum from an agent — read threads, draft cited replies, verify webhooks, enforce FTC safeguards, and deploy with OIDC. (not published)</title>
-<rect x="404" y="1699" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="416" y="1718" font-size="13" font-weight="700" fill="#9da7b1">awdiscourse</text>
-<circle cx="592" cy="1714" r="3.5" fill="#d29922"/>
-<text x="584" y="1717" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<a href="https://github.com/Aitherium/awdiscourse" target="_blank"><g id="brick-awdiscourse"><title>awdiscourse — Drive any Discourse forum from an agent — read threads, draft cited replies, verify webhooks, enforce FTC safeguards, and deploy with OIDC. (public)</title>
+<rect x="404" y="1699" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="416" y="1718" font-size="13" font-weight="700" fill="#e6edf3">awdiscourse</text>
+<circle cx="592" cy="1714" r="3.5" fill="#3fb950"/>
+<text x="584" y="1717" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
 <text x="416" y="1733" font-size="10" fill="#9da7b1">Drive any Discourse forum from an</text>
 <text x="416" y="1746" font-size="10" fill="#9da7b1">agent — read threads, draft cited…</text>
-</g>
+</g></a>
 <a href="https://github.com/Aitherium/aitheros-ui" target="_blank"><g id="brick-awdesk"><title>awdesk — Aither World Desk — the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay. (public)</title>
 <rect x="612" y="1699" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="624" y="1718" font-size="13" font-weight="700" fill="#e6edf3">awdesk</text>
@@ -783,22 +783,22 @@
 <text x="208" y="2021" font-size="10" fill="#9da7b1">See this machine — what is on</text>
 <text x="208" y="2034" font-size="10" fill="#9da7b1">screen, and where to click it.</text>
 </g></a>
-<g id="brick-awxr"><title>awxr — Spatial AR glasses computer-use engine — OLED-black see-through display mode, native Wayland pointer, $1 Air-Runes, 4-bank Stratagems, head IMU, and stdio MCP. (not published)</title>
-<rect x="404" y="1987" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="416" y="2006" font-size="13" font-weight="700" fill="#9da7b1">awxr</text>
-<circle cx="592" cy="2002" r="3.5" fill="#d29922"/>
-<text x="584" y="2005" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<a href="https://github.com/Aitherium/awxr" target="_blank"><g id="brick-awxr"><title>awxr — Spatial AR glasses computer-use engine — OLED-black see-through display mode, native Wayland pointer, $1 Air-Runes, 4-bank Stratagems, head IMU, and stdio MCP. (public)</title>
+<rect x="404" y="1987" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="416" y="2006" font-size="13" font-weight="700" fill="#e6edf3">awxr</text>
+<circle cx="592" cy="2002" r="3.5" fill="#3fb950"/>
+<text x="584" y="2005" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
 <text x="416" y="2021" font-size="10" fill="#9da7b1">Spatial AR glasses computer-use</text>
 <text x="416" y="2034" font-size="10" fill="#9da7b1">engine — OLED-black see-through…</text>
-</g>
-<g id="brick-awblackbox"><title>awblackbox — Zero-video perception flight recorder &amp; deterministic shadow-replay self-tuner — bounded RAM rings, zero-regression CI gates, Ed25519 flight receipts, CLI, and stdio MCP (Apache-2.0 open core). (not published)</title>
-<rect x="612" y="1987" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="624" y="2006" font-size="13" font-weight="700" fill="#9da7b1">awblackbox</text>
-<circle cx="800" cy="2002" r="3.5" fill="#d29922"/>
-<text x="792" y="2005" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+</g></a>
+<a href="https://github.com/Aitherium/awblackbox" target="_blank"><g id="brick-awblackbox"><title>awblackbox — Zero-video perception flight recorder &amp; deterministic shadow-replay self-tuner — bounded RAM rings, zero-regression CI gates, Ed25519 flight receipts, CLI, and stdio MCP (Apache-2.0 open core). (public)</title>
+<rect x="612" y="1987" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="624" y="2006" font-size="13" font-weight="700" fill="#e6edf3">awblackbox</text>
+<circle cx="800" cy="2002" r="3.5" fill="#3fb950"/>
+<text x="792" y="2005" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
 <text x="624" y="2021" font-size="10" fill="#9da7b1">Zero-video perception flight</text>
 <text x="624" y="2034" font-size="10" fill="#9da7b1">recorder &amp; deterministic…</text>
-</g>
+</g></a>
 <a href="https://github.com/Aitherium/awcams" target="_blank"><g id="brick-awcams"><title>awcams — Private camera recording and one-line event summaries, on storage you own. (public)</title>
 <rect x="820" y="1987" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="832" y="2006" font-size="13" font-weight="700" fill="#e6edf3">awcams</text>
@@ -855,14 +855,14 @@
 <text x="416" y="2153" font-size="10" fill="#9da7b1">An outline becomes a narrated video</text>
 <text x="416" y="2166" font-size="10" fill="#9da7b1">— and the file says which voice…</text>
 </g></a>
-<g id="brick-awmusic"><title>awmusic — Sovereign audio deck — compose tracks locally, browse your library, and publish signed shares with zero external dependencies. (not published)</title>
-<rect x="612" y="2119" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="624" y="2138" font-size="13" font-weight="700" fill="#9da7b1">awmusic</text>
-<circle cx="800" cy="2134" r="3.5" fill="#d29922"/>
-<text x="792" y="2137" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<a href="https://github.com/Aitherium/awmusic" target="_blank"><g id="brick-awmusic"><title>awmusic — Sovereign audio deck — compose tracks locally, browse your library, and publish signed shares with zero external dependencies. (public)</title>
+<rect x="612" y="2119" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="624" y="2138" font-size="13" font-weight="700" fill="#e6edf3">awmusic</text>
+<circle cx="800" cy="2134" r="3.5" fill="#3fb950"/>
+<text x="792" y="2137" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
 <text x="624" y="2153" font-size="10" fill="#9da7b1">Sovereign audio deck — compose</text>
 <text x="624" y="2166" font-size="10" fill="#9da7b1">tracks locally, browse your…</text>
-</g>
+</g></a>
 <g id="brick-awforge"><title>awforge — A render pipeline you drive from an agent — grade, master, animate, train. (planned)</title>
 <rect x="820" y="2119" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="832" y="2138" font-size="13" font-weight="700" fill="#9da7b1">awforge</text>
@@ -928,14 +928,14 @@
 <text x="416" y="2309" font-size="10" fill="#9da7b1">A Linux you can hand to an agent —</text>
 <text x="416" y="2322" font-size="10" fill="#9da7b1">immutable x86_64 &amp; ARM64 (aarch64)…</text>
 </g></a>
-<g id="brick-awboot"><title>awboot — Verifiable PXE, iPXE, UEFI HTTP Boot, and in-place bootc bare-metal provisioning for x86_64 and aarch64 fleets. (not published)</title>
-<rect x="612" y="2275" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="624" y="2294" font-size="13" font-weight="700" fill="#9da7b1">awboot</text>
-<circle cx="800" cy="2290" r="3.5" fill="#d29922"/>
-<text x="792" y="2293" font-size="9" text-anchor="end" fill="#9da7b1">not published</text>
+<a href="https://github.com/Aitherium/awboot" target="_blank"><g id="brick-awboot"><title>awboot — Verifiable PXE, iPXE, UEFI HTTP Boot, and in-place bootc bare-metal provisioning for x86_64 and aarch64 fleets. (public)</title>
+<rect x="612" y="2275" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
+<text x="624" y="2294" font-size="13" font-weight="700" fill="#e6edf3">awboot</text>
+<circle cx="800" cy="2290" r="3.5" fill="#3fb950"/>
+<text x="792" y="2293" font-size="9" text-anchor="end" fill="#9da7b1">public</text>
 <text x="624" y="2309" font-size="10" fill="#9da7b1">Verifiable PXE, iPXE, UEFI HTTP</text>
 <text x="624" y="2322" font-size="10" fill="#9da7b1">Boot, and in-place bootc bare-meta…</text>
-</g>
+</g></a>
 <a href="https://github.com/Aitherium/awact" target="_blank"><g id="brick-awact"><title>awact — Out-of-band GitHub Actions runner substrate for autonomous host watchdogs, cloud LLM triage swarms, and fail-closed remote recovery. (public)</title>
 <rect x="820" y="2275" width="200" height="58" rx="6" fill="#0d1117" stroke="#6e7681" stroke-width="1"/>
 <text x="832" y="2294" font-size="13" font-weight="700" fill="#e6edf3">awact</text>
