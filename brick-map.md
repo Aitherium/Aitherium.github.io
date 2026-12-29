@@ -4,8 +4,8 @@
 
 **`awharness`** — the super agent harness. One name for the kit, the shell and the bricks an agent works with, taken together. It is a harness that sits above other harnesses: the shell drives Google Antigravity, Claude Code, Codex and the rest as real products, and the bricks give every one of them the same memory, jobs, leases, permits and tools.
 
-- **Today:** Turnkey one-line installers (`curl -fsSL https://aitherium.com/install.sh | sh` on macOS/Linux, `irm https://aitherium.com/install.ps1 | iex` on Windows, or zero-Python `uv` via `awdk/install/install.{sh,ps1}`) install `awdk`, wire the wizard, and `adk harness up` brings up the local harness daemons (`hookd`, `awsh`, `aw-hub`), checks installed bricks (`adk harness parts`), and auto-wires detected coding agents (`adk antigravity setup`, `adk claude setup`). Individual optional bricks also install standalone (`pip install awdk`, `npm i -g @aitherium/awsh`), and the standalone `awharness` umbrella CLI package is built and pending PyPI publish.
-- **Planned, not built:** Publish the `awharness` umbrella package to PyPI and a public repository so every composed brick installs together under one `pip install awharness` command.
+- **Today:** Turnkey one-line installers (`curl -fsSL https://aitherium.com/install.sh | sh` on macOS/Linux, `irm https://aitherium.com/install.ps1 | iex` on Windows, or zero-Python `uv` via `awdk/install/install.{sh,ps1}`) install `awdk`, wire the wizard, and `adk harness up` brings up the local harness daemons (`hookd`, `awsh`, `aw-hub`), checks installed bricks (`adk harness parts`), and auto-wires detected coding agents (`adk antigravity setup`, `adk claude setup`). Individual optional bricks also install standalone (`pip install awdk`, `npm i -g @aitherium/awsh`), and the standalone `awharness` umbrella CLI repo is live (`pip install git+https://github.com/Aitherium/awharness.git`, PyPI publish pending next rate-limit window).
+- **Planned, not built:** Publish the `awharness` umbrella package to PyPI so every composed brick installs together under one `pip install awharness` command.
 - **Composed (15, bold below):** `awdk` `awsh` `awskills` `awm` `awgraph` `awrun` `awrise` `awgit` `awpermit` `awrelay` `awnode` `awneuron` `awrepl` `awrecurse` `awpatch`
 
 Check this machine: `adk harness up`.
@@ -39,7 +39,7 @@ Three names, one for each job. Each is a grouping of pieces that exist on their 
 
 **`awengine`** — The pieces that run a world: a story takes a turn a checker can refuse, a simulation advances by a tick, and the platform's own senses are rolled forward as a dream. The harness runs the agents that live in these worlds; the model is what predicts them.
 
-- **Today:** One brick, `awsaga`, is registered and not yet installable, and the standalone Apache-2.0 `awengine` facade package (tick-based simulation, continuity checking, and latent imagination CLI) is built and pending PyPI publish. The rest are fleet services, not packages: AitherSaga keeps story projects and turns, Prometheus is the tick-based world simulation (not the metrics product, which is a different service), AitherCNS fuses the platform's senses into one state and rolls it forward, and Prospector is a failure-forecast head inside AitherCNS. AitherCNS and Prospector are off unless switched on.
+- **Today:** One brick, `awsaga`, is registered and not yet installable, and the standalone Apache-2.0 `awengine` facade package (tick-based simulation, continuity checking, and latent imagination CLI) is live on GitHub (`pip install git+https://github.com/Aitherium/awengine.git`, PyPI publish pending next rate-limit window). The rest are fleet services, not packages: AitherSaga keeps story projects and turns, Prometheus is the tick-based world simulation (not the metrics product, which is a different service), AitherCNS fuses the platform's senses into one state and rolls it forward, and Prospector is a failure-forecast head inside AitherCNS. AitherCNS and Prospector are off unless switched on.
 - **Planned, not built:** Publish `awengine` to PyPI and connect world packs directly to the shared simulation and imagination facade behind one command.
 - **Start here:** `saga_continuity_check`
 - `AitherSaga` (service, not a brick): Story projects, characters, places and turns, with a continuity check.
@@ -98,9 +98,9 @@ Boxes with a solid outline have a public repository; a dashed outline means none
 | **Reasoning and learning** | Think a hard question through, decide, and improve from the result. | [**awrecurse**](https://github.com/Aitherium/awrecurse) · [**awpredict**](https://github.com/Aitherium/awpredict) · [**awneuron**](https://github.com/Aitherium/awneuron) · [**awgym**](https://github.com/Aitherium/awgym) · [awreason](https://github.com/Aitherium/awreason) · [awprism](https://github.com/Aitherium/awprism) · [awdecide](https://github.com/Aitherium/awdecide) · [awdelphi](https://github.com/Aitherium/awdelphi) · [awevolve](https://github.com/Aitherium/awevolve) · [awrena](https://github.com/Aitherium/awrena) · [awclassify](https://github.com/Aitherium/awclassify) · [awtoll](https://github.com/Aitherium/awtoll) · [awbench](https://github.com/Aitherium/awbench) |
 | **Work** | Jobs, schedules, version control and the files work leaves behind. | [**awrun**](https://github.com/Aitherium/awrun) · [**awrise**](https://github.com/Aitherium/awrise) · [**awgit**](https://github.com/Aitherium/awgit) · [awpool](https://github.com/Aitherium/awpool) · [awedgerunner](https://github.com/Aitherium/awedgerunner) · [awrecover](https://github.com/Aitherium/awrecover) · [awstorage](https://github.com/Aitherium/awstorage) · [awrtifact](https://github.com/Aitherium/awrtifact) · [awshare](https://github.com/Aitherium/awshare) · awsync *(merged)* · [awreport](https://github.com/Aitherium/awreport) · awlog *(planned)* · [awtax](https://github.com/Aitherium/awtax) · [awsuite](https://github.com/Aitherium/awsuite) |
 | **Trust** | Who is calling, what they may do, and the record of what they did. | [**awpermit**](https://github.com/Aitherium/awpermit) · [**awpatch**](https://github.com/Aitherium/awpatch) · [awnest](https://github.com/Aitherium/awnest) · [awprove](https://github.com/Aitherium/awprove) · [awseal](https://github.com/Aitherium/awseal) · [awdit](https://github.com/Aitherium/awdit) · [awbac](https://github.com/Aitherium/awbac) · [awiam](https://github.com/Aitherium/awiam) · [awwall](https://github.com/Aitherium/awwall) · [awnboard](https://github.com/Aitherium/awnboard) · [awscope](https://github.com/Aitherium/awscope) · [awgov](https://github.com/Aitherium/awgov) |
-| **Reach** | Messages, people, devices and the network between them. | [**awrelay**](https://github.com/Aitherium/awrelay) · [awlert](https://github.com/Aitherium/awlert) · [awask](https://github.com/Aitherium/awask) · [awmail](https://github.com/Aitherium/awmail) · [awdiscord](https://github.com/Aitherium/awdiscord) · awdiscourse *(not published)* · [awdesk](https://github.com/Aitherium/aitheros-ui) · awmobile *(not published)* · [awcopilot](https://github.com/Aitherium/awcopilot) · [awtunnel](https://github.com/Aitherium/awtunnel) · [awnet](https://github.com/Aitherium/awnet) · [awport](https://github.com/Aitherium/awport) · [awplay](https://github.com/Aitherium/awplay) · [awcrowd](https://github.com/Aitherium/awcrowd) · [awgather](https://github.com/Aitherium/awgather) · [awspace](https://github.com/Aitherium/awspace) |
-| **Senses and media** | See, hear, browse, render and show. | **awsaga** *(planned)* · [awbrowse](https://github.com/Aitherium/awbrowse) · [awvoice](https://github.com/Aitherium/awvoice) · [awvision](https://github.com/Aitherium/awvision) · [awscreen](https://github.com/Aitherium/awscreen) · awxr *(not published)* · awblackbox *(not published)* · [awcams](https://github.com/Aitherium/awcams) · [awstream](https://github.com/Aitherium/awstream) · [awkit](https://github.com/Aitherium/awkit) · [awbeads](https://github.com/Aitherium/awbeads) · [awsprite](https://github.com/Aitherium/awsprite) · [awavatar](https://github.com/Aitherium/awavatar) · [awdeck](https://github.com/Aitherium/awdeck) · awmusic *(not published)* · awforge *(planned)* · mediaforge *(not published)* · awiris *(planned)* · [gawbbonet](https://github.com/Aitherium/gawbbonet) · [awexpress](https://github.com/Aitherium/awexpress) |
-| **Substrate** | The OS, the gateway and the model serving everything above runs on. | [**awnode**](https://github.com/Aitherium/awnode) · [awnix](https://github.com/Aitherium/awnix) · awboot *(not published)* · [awact](https://github.com/Aitherium/awact) · aitheros *(not published)* · awdaemons *(not published)* · [awrouter](https://github.com/Aitherium/awrouter) · [awswarm](https://github.com/Aitherium/awswarm) · [awbonsai](https://github.com/Aitherium/awbonsai) · [awasp](https://github.com/Aitherium/awasp) · [aitherkvcache](https://github.com/Aitherium/aitherkvcache) · [AitherZero](https://github.com/Aitherium/AitherZero) |
+| **Reach** | Messages, people, devices and the network between them. | [**awrelay**](https://github.com/Aitherium/awrelay) · [awlert](https://github.com/Aitherium/awlert) · [awask](https://github.com/Aitherium/awask) · [awmail](https://github.com/Aitherium/awmail) · [awdiscord](https://github.com/Aitherium/awdiscord) · [awdiscourse](https://github.com/Aitherium/awdiscourse) · [awdesk](https://github.com/Aitherium/aitheros-ui) · awmobile *(not published)* · [awcopilot](https://github.com/Aitherium/awcopilot) · [awtunnel](https://github.com/Aitherium/awtunnel) · [awnet](https://github.com/Aitherium/awnet) · [awport](https://github.com/Aitherium/awport) · [awplay](https://github.com/Aitherium/awplay) · [awcrowd](https://github.com/Aitherium/awcrowd) · [awgather](https://github.com/Aitherium/awgather) · [awspace](https://github.com/Aitherium/awspace) |
+| **Senses and media** | See, hear, browse, render and show. | **awsaga** *(planned)* · [awbrowse](https://github.com/Aitherium/awbrowse) · [awvoice](https://github.com/Aitherium/awvoice) · [awvision](https://github.com/Aitherium/awvision) · [awscreen](https://github.com/Aitherium/awscreen) · [awxr](https://github.com/Aitherium/awxr) · [awblackbox](https://github.com/Aitherium/awblackbox) · [awcams](https://github.com/Aitherium/awcams) · [awstream](https://github.com/Aitherium/awstream) · [awkit](https://github.com/Aitherium/awkit) · [awbeads](https://github.com/Aitherium/awbeads) · [awsprite](https://github.com/Aitherium/awsprite) · [awavatar](https://github.com/Aitherium/awavatar) · [awdeck](https://github.com/Aitherium/awdeck) · [awmusic](https://github.com/Aitherium/awmusic) · awforge *(planned)* · mediaforge *(not published)* · awiris *(planned)* · [gawbbonet](https://github.com/Aitherium/gawbbonet) · [awexpress](https://github.com/Aitherium/awexpress) |
+| **Substrate** | The OS, the gateway and the model serving everything above runs on. | [**awnode**](https://github.com/Aitherium/awnode) · [awnix](https://github.com/Aitherium/awnix) · [awboot](https://github.com/Aitherium/awboot) · [awact](https://github.com/Aitherium/awact) · aitheros *(not published)* · awdaemons *(not published)* · [awrouter](https://github.com/Aitherium/awrouter) · [awswarm](https://github.com/Aitherium/awswarm) · [awbonsai](https://github.com/Aitherium/awbonsai) · [awasp](https://github.com/Aitherium/awasp) · [aitherkvcache](https://github.com/Aitherium/aitherkvcache) · [AitherZero](https://github.com/Aitherium/AitherZero) |
 
 ## Every brick
 
@@ -170,7 +170,7 @@ Boxes with a solid outline have a public repository; a dashed outline means none
 | Reach | [awask](https://github.com/Aitherium/awask) | Your agent asks you a question — and acts on your answer. | public |
 | Reach | [awmail](https://github.com/Aitherium/awmail) | Give an agent an email address — send, and actually receive. | public |
 | Reach | [awdiscord](https://github.com/Aitherium/awdiscord) | Put any agent on Discord as a real bot, with an operator in the loop. | public |
-| Reach | awdiscourse *(not published)* | Drive any Discourse forum from an agent — read threads, draft cited replies, verify webhooks, enforce FTC safeguards, and deploy with OIDC. | not published |
+| Reach | [awdiscourse](https://github.com/Aitherium/awdiscourse) | Drive any Discourse forum from an agent — read threads, draft cited replies, verify webhooks, enforce FTC safeguards, and deploy with OIDC. | public |
 | Reach | [awdesk](https://github.com/Aitherium/aitheros-ui) | Aither World Desk — the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay. | public |
 | Reach | awmobile *(not published)* | Native Android phone, Android XR glasses, and Wear OS companion apps built straight from the Android SDK — zero Gradle, zero AndroidX. | not published |
 | Reach | [awcopilot](https://github.com/Aitherium/awcopilot) | Browser extension — federated AI search, page context, and the Living OS overlay. | public |
@@ -186,8 +186,8 @@ Boxes with a solid outline have a public repository; a dashed outline means none
 | Senses and media | [awvoice](https://github.com/Aitherium/awvoice) | Hear and speak — transcribe audio, synthesize a voice. | public |
 | Senses and media | [awvision](https://github.com/Aitherium/awvision) | See an image — describe it, ask it a question, compare two. | public |
 | Senses and media | [awscreen](https://github.com/Aitherium/awscreen) | See this machine — what is on screen, and where to click it. | public |
-| Senses and media | awxr *(not published)* | Spatial AR glasses computer-use engine — OLED-black see-through display mode, native Wayland pointer, $1 Air-Runes, 4-bank Stratagems, head IMU, and stdio MCP. | not published |
-| Senses and media | awblackbox *(not published)* | Zero-video perception flight recorder & deterministic shadow-replay self-tuner — bounded RAM rings, zero-regression CI gates, Ed25519 flight receipts, CLI, and stdio MCP (Apache-2.0 open core). | not published |
+| Senses and media | [awxr](https://github.com/Aitherium/awxr) | Spatial AR glasses computer-use engine — OLED-black see-through display mode, native Wayland pointer, $1 Air-Runes, 4-bank Stratagems, head IMU, and stdio MCP. | public |
+| Senses and media | [awblackbox](https://github.com/Aitherium/awblackbox) | Zero-video perception flight recorder & deterministic shadow-replay self-tuner — bounded RAM rings, zero-regression CI gates, Ed25519 flight receipts, CLI, and stdio MCP (Apache-2.0 open core). | public |
 | Senses and media | [awcams](https://github.com/Aitherium/awcams) | Private camera recording and one-line event summaries, on storage you own. | public |
 | Senses and media | [awstream](https://github.com/Aitherium/awstream) | Dual-stream producer for YouTube Live and Discord Voice with OBS control and a live 1080p Browser Source HUD. | public |
 | Senses and media | [awkit](https://github.com/Aitherium/awkit) | Render an agent panel from a tool result — one component, any React app. | public |
@@ -195,7 +195,7 @@ Boxes with a solid outline have a public repository; a dashed outline means none
 | Senses and media | [awsprite](https://github.com/Aitherium/awsprite) | Hatch a companion that grows only from what you teach it, then take it home. | public |
 | Senses and media | [awavatar](https://github.com/Aitherium/awavatar) | One character spec in, a rigged, animated, multi-style avatar pack out. | public |
 | Senses and media | [awdeck](https://github.com/Aitherium/awdeck) | An outline becomes a narrated video — and the file says which voice really spoke it. | public |
-| Senses and media | awmusic *(not published)* | Sovereign audio deck — compose tracks locally, browse your library, and publish signed shares with zero external dependencies. | not published |
+| Senses and media | [awmusic](https://github.com/Aitherium/awmusic) | Sovereign audio deck — compose tracks locally, browse your library, and publish signed shares with zero external dependencies. | public |
 | Senses and media | awforge *(planned)* | A render pipeline you drive from an agent — grade, master, animate, train. | planned |
 | Senses and media | mediaforge *(not published)* | The creative studio — search the boards, render scenes, keep the character. | not published |
 | Senses and media | awiris *(planned)* | Hand it three reference images and get one style card and one critique back. | planned |
@@ -203,7 +203,7 @@ Boxes with a solid outline have a public repository; a dashed outline means none
 | Senses and media | [awexpress](https://github.com/Aitherium/awexpress) | One expression pack of stickers, emoji, captions and sounds, compiled for every app. | public |
 | Substrate | [**awnode**](https://github.com/Aitherium/awnode) | A lightweight local gateway — bridges your apps to the AI backends you chose. | public |
 | Substrate | [awnix](https://github.com/Aitherium/awnix) | A Linux you can hand to an agent — immutable x86_64 & ARM64 (aarch64) base, capabilities included. | public |
-| Substrate | awboot *(not published)* | Verifiable PXE, iPXE, UEFI HTTP Boot, and in-place bootc bare-metal provisioning for x86_64 and aarch64 fleets. | not published |
+| Substrate | [awboot](https://github.com/Aitherium/awboot) | Verifiable PXE, iPXE, UEFI HTTP Boot, and in-place bootc bare-metal provisioning for x86_64 and aarch64 fleets. | public |
 | Substrate | [awact](https://github.com/Aitherium/awact) | Out-of-band GitHub Actions runner substrate for autonomous host watchdogs, cloud LLM triage swarms, and fail-closed remote recovery. | public |
 | Substrate | aitheros *(not published)* | One file you run, and the machine has a local AI stack. | not published |
 | Substrate | awdaemons *(not published)* | The AitherOS daemons as one file — no Python, no signing, no install. | not published |
@@ -301,7 +301,7 @@ flowchart TB
     b_awask["awask"]:::live
     b_awmail["awmail"]:::live
     b_awdiscord["awdiscord"]:::live
-    b_awdiscourse["awdiscourse"]:::notyet
+    b_awdiscourse["awdiscourse"]:::live
     b_awdesk["awdesk"]:::live
     b_awmobile["awmobile"]:::notyet
     b_awcopilot["awcopilot"]:::live
@@ -320,8 +320,8 @@ flowchart TB
     b_awvoice["awvoice"]:::live
     b_awvision["awvision"]:::live
     b_awscreen["awscreen"]:::live
-    b_awxr["awxr"]:::notyet
-    b_awblackbox["awblackbox"]:::notyet
+    b_awxr["awxr"]:::live
+    b_awblackbox["awblackbox"]:::live
     b_awcams["awcams"]:::live
     b_awstream["awstream"]:::live
     b_awkit["awkit"]:::live
@@ -329,7 +329,7 @@ flowchart TB
     b_awsprite["awsprite"]:::live
     b_awavatar["awavatar"]:::live
     b_awdeck["awdeck"]:::live
-    b_awmusic["awmusic"]:::notyet
+    b_awmusic["awmusic"]:::live
     b_awforge["awforge"]:::notyet
     b_mediaforge["mediaforge"]:::notyet
     b_awiris["awiris"]:::notyet
@@ -340,7 +340,7 @@ flowchart TB
     direction LR
     b_awnode["awnode"]:::core
     b_awnix["awnix"]:::live
-    b_awboot["awboot"]:::notyet
+    b_awboot["awboot"]:::live
     b_awact["awact"]:::live
     b_aitheros["aitheros"]:::notyet
     b_awdaemons["awdaemons"]:::notyet
@@ -420,6 +420,7 @@ flowchart TB
   click b_awask "https://github.com/Aitherium/awask"
   click b_awmail "https://github.com/Aitherium/awmail"
   click b_awdiscord "https://github.com/Aitherium/awdiscord"
+  click b_awdiscourse "https://github.com/Aitherium/awdiscourse"
   click b_awdesk "https://github.com/Aitherium/aitheros-ui"
   click b_awcopilot "https://github.com/Aitherium/awcopilot"
   click b_awtunnel "https://github.com/Aitherium/awtunnel"
@@ -433,6 +434,8 @@ flowchart TB
   click b_awvoice "https://github.com/Aitherium/awvoice"
   click b_awvision "https://github.com/Aitherium/awvision"
   click b_awscreen "https://github.com/Aitherium/awscreen"
+  click b_awxr "https://github.com/Aitherium/awxr"
+  click b_awblackbox "https://github.com/Aitherium/awblackbox"
   click b_awcams "https://github.com/Aitherium/awcams"
   click b_awstream "https://github.com/Aitherium/awstream"
   click b_awkit "https://github.com/Aitherium/awkit"
@@ -440,10 +443,12 @@ flowchart TB
   click b_awsprite "https://github.com/Aitherium/awsprite"
   click b_awavatar "https://github.com/Aitherium/awavatar"
   click b_awdeck "https://github.com/Aitherium/awdeck"
+  click b_awmusic "https://github.com/Aitherium/awmusic"
   click b_gawbbonet "https://github.com/Aitherium/gawbbonet"
   click b_awexpress "https://github.com/Aitherium/awexpress"
   click b_awnode "https://github.com/Aitherium/awnode"
   click b_awnix "https://github.com/Aitherium/awnix"
+  click b_awboot "https://github.com/Aitherium/awboot"
   click b_awact "https://github.com/Aitherium/awact"
   click b_awrouter "https://github.com/Aitherium/awrouter"
   click b_awswarm "https://github.com/Aitherium/awswarm"
